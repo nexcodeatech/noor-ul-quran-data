@@ -1,1 +1,0 @@
-# noor-ul-quran-data
