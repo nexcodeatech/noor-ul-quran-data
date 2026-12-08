@@ -1,1 +1,899 @@
-{"surah_id": 1, "juz": 1, "verses": [{"verse_key": "1:1", "id": 1, "number": 1, "juz": 1, "hizb": 1, "rub_el_hizb": 1, "page": 1, "manzil": 1, "ruku": 1, "sajdah": null, "arabic": {"uthmani": {"uthmani": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ", "uthmani_simple": "بسم الله الرحمن الرحيم", "qpc_hafs": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ١", "qpc_v1": "ﭑ ﭒ ﭓ ﭔ ﭕ", "qpc_v2": "ﱁ ﱂ ﱃ ﱄ ﱅ"}, "indopak": {"indopak": "بِسۡمِ اللهِ الرَّحۡمٰنِ الرَّحِيۡمِ", "indopak_nastaleeq": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ ۟", "qpc_nastaleeq": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ ۟"}, "other": {"imlaei": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ", "imlaei_simple": "بسم الله الرحمن الرحيم"}, "tajweed": {"html": "بِسْمِ <tajweed class=ham_wasl>ٱ</tajweed>للَّهِ <tajweed class=ham_wasl>ٱ</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>رَّحْمَ<tajweed class=madda_normal>ـٰ</tajweed>نِ <tajweed class=ham_wasl>ٱ</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>رَّح<tajweed class=madda_permissible>ِي</tajweed>مِ <span class=end>١</span>", "plain": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ", "rules": [{"rule": "ham_wasl", "start": 7, "end": 8, "text": "ٱ"}, {"rule": "ham_wasl", "start": 15, "end": 16, "text": "ٱ"}, {"rule": "laam_shamsiyah", "start": 16, "end": 17, "text": "ل"}, {"rule": "madda_normal", "start": 24, "end": 26, "text": "ـٰ"}, {"rule": "ham_wasl", "start": 29, "end": 30, "text": "ٱ"}, {"rule": "laam_shamsiyah", "start": 30, "end": 31, "text": "ل"}, {"rule": "madda_permissible", "start": 35, "end": 37, "text": "ِي"}]}}, "words": [{"position": 1, "location": "1:1:1", "uthmani": "بِسْمِ", "indopak": "بِسۡمِ", "tajweed": "بِسۡمِ", "qpc_v1": "ﭑ", "qpc_v2": "ﱁ", "page": 1, "line": 2, "transliteration": "bis'mi", "translation": "In (the) name", "translation_ur": "ساتھ نام", "translation_ps": "په نوم"}, {"position": 2, "location": "1:1:2", "uthmani": "ٱللَّهِ", "indopak": "اللهِ", "tajweed": "<rule class=ham_wasl>ٱ</rule>للَّهِ", "qpc_v1": "ﭒ", "qpc_v2": "ﱂ", "page": 1, "line": 2, "transliteration": "l-lahi", "translation": "(of) Allah", "translation_ur": "اللہ کے", "translation_ps": "د الله"}, {"position": 3, "location": "1:1:3", "uthmani": "ٱلرَّحْمَـٰنِ", "indopak": "الرَّحۡمٰنِ", "tajweed": "<rule class=ham_wasl>ٱ</rule><rule class=laam_shamsiyah>ل</rule>رَّحۡمَ<rule class=madda_normal>ـٰ</rule>نِ", "qpc_v1": "ﭓ", "qpc_v2": "ﱃ", "page": 1, "line": 2, "transliteration": "l-raḥmāni", "translation": "the Most Gracious", "translation_ur": "جو بے حد مہربان ہے", "translation_ps": "چې ډېر مهربان دے"}, {"position": 4, "location": "1:1:4", "uthmani": "ٱلرَّحِيمِ", "indopak": "الرَّحِيۡمِ", "tajweed": "<rule class=ham_wasl>ٱ</rule><rule class=laam_shamsiyah>ل</rule>رَّح<rule class=madda_permissible>ِي</rule>مِ", "qpc_v1": "ﭔ", "qpc_v2": "ﱄ", "page": 1, "line": 2, "transliteration": "l-raḥīmi", "translation": "the Most Merciful", "translation_ur": "بار بار رحم فرمانے والا ہے", "translation_ps": "بار بار رحم کوونکے دے"}]}, {"verse_key": "1:2", "id": 2, "number": 2, "juz": 1, "hizb": 1, "rub_el_hizb": 1, "page": 1, "manzil": 1, "ruku": 1, "sajdah": null, "arabic": {"uthmani": {"uthmani": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ", "uthmani_simple": "الحمد لله رب العلمين", "qpc_hafs": "ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ ٢", "qpc_v1": "ﭖ ﭗ ﭘ ﭙ ﭚ", "qpc_v2": "ﱆ ﱇ ﱈ ﱉ ﱊ"}, "indopak": {"indopak": "اَلۡحَمۡدُ لِلّٰهِ رَبِّ الۡعٰلَمِيۡنَۙ‏", "indopak_nastaleeq": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِیْنَ ۟ۙ", "qpc_nastaleeq": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِیْنَ ۟ۙ"}, "other": {"imlaei": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ", "imlaei_simple": "الحمد لله رب العالمين"}, "tajweed": {"html": "ٱلْحَمْدُ لِلَّهِ رَبِّ <tajweed class=ham_wasl>ٱ</tajweed>لْعَ<tajweed class=madda_normal>ـٰ</tajweed>لَم<tajweed class=madda_permissible>ِي</tajweed>نَ <span class=end>٢</span>", "plain": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ", "rules": [{"rule": "ham_wasl", "start": 24, "end": 25, "text": "ٱ"}, {"rule": "madda_normal", "start": 29, "end": 31, "text": "ـٰ"}, {"rule": "madda_permissible", "start": 34, "end": 36, "text": "ِي"}]}}, "words": [{"position": 1, "location": "1:2:1", "uthmani": "ٱلْحَمْدُ", "indopak": "اَلۡحَمۡدُ", "tajweed": "ٱلۡحَمۡدُ", "qpc_v1": "ﭖ", "qpc_v2": "ﱆ", "page": 1, "line": 3, "transliteration": "al-ḥamdu", "translation": "All praises and thanks", "translation_ur": "سب تعریف", "translation_ps": "ټول تعریف"}, {"position": 2, "location": "1:2:2", "uthmani": "لِلَّهِ", "indopak": "لِلّٰهِ", "tajweed": "لِلَّهِ", "qpc_v1": "ﭗ", "qpc_v2": "ﱇ", "page": 1, "line": 3, "transliteration": "lillahi", "translation": "(be) to Allah", "translation_ur": "اللہ کے لیے ہے", "translation_ps": "د الله دپاره دے"}, {"position": 3, "location": "1:2:3", "uthmani": "رَبِّ", "indopak": "رَبِّ", "tajweed": "رَبِّ", "qpc_v1": "ﭘ", "qpc_v2": "ﱈ", "page": 1, "line": 3, "transliteration": "rabbi", "translation": "the Lord", "translation_ur": "جو رب ہے", "translation_ps": "چې رب دے"}, {"position": 4, "location": "1:2:4", "uthmani": "ٱلْعَـٰلَمِينَ", "indopak": "الۡعٰلَمِيۡنَۙ‏", "tajweed": "<rule class=ham_wasl>ٱ</rule>لۡعَ<rule class=madda_normal>ـٰ</rule>لَم<rule class=madda_permissible>ِي</rule>نَ", "qpc_v1": "ﭙ", "qpc_v2": "ﱉ", "page": 1, "line": 3, "transliteration": "l-ʿālamīna", "translation": "of the universe", "translation_ur": "تمام جہانوں کا", "translation_ps": "د ټولو جهانونو"}]}, {"verse_key": "1:3", "id": 3, "number": 3, "juz": 1, "hizb": 1, "rub_el_hizb": 1, "page": 1, "manzil": 1, "ruku": 1, "sajdah": null, "arabic": {"uthmani": {"uthmani": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ", "uthmani_simple": "الرحمن الرحيم", "qpc_hafs": "ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ٣", "qpc_v1": "ﭛ ﭜ ﭝ", "qpc_v2": "ﱋ ﱌ ﱍ"}, "indopak": {"indopak": "الرَّحۡمٰنِ الرَّحِيۡمِۙ‏", "indopak_nastaleeq": "الرَّحْمٰنِ الرَّحِیْمِ ۟ۙ", "qpc_nastaleeq": "الرَّحْمٰنِ الرَّحِیْمِ ۟ۙ"}, "other": {"imlaei": "الرَّحْمَٰنِ الرَّحِيمِ", "imlaei_simple": "الرحمن الرحيم"}, "tajweed": {"html": "ٱ<tajweed class=laam_shamsiyah>ل</tajweed>رَّحْمَ<tajweed class=madda_normal>ـٰ</tajweed>نِ <tajweed class=ham_wasl>ٱ</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>رَّح<tajweed class=madda_permissible>ِي</tajweed>مِ <span class=end>٣</span>", "plain": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ", "rules": [{"rule": "laam_shamsiyah", "start": 1, "end": 2, "text": "ل"}, {"rule": "madda_normal", "start": 9, "end": 11, "text": "ـٰ"}, {"rule": "ham_wasl", "start": 14, "end": 15, "text": "ٱ"}, {"rule": "laam_shamsiyah", "start": 15, "end": 16, "text": "ل"}, {"rule": "madda_permissible", "start": 20, "end": 22, "text": "ِي"}]}}, "words": [{"position": 1, "location": "1:3:1", "uthmani": "ٱلرَّحْمَـٰنِ", "indopak": "الرَّحۡمٰنِ", "tajweed": "ٱ<rule class=laam_shamsiyah>ل</rule>رَّحۡمَ<rule class=madda_normal>ـٰ</rule>نِ", "qpc_v1": "ﭛ", "qpc_v2": "ﱋ", "page": 1, "line": 4, "transliteration": "al-raḥmāni", "translation": "The Most Gracious", "translation_ur": "جو بہت مہربان", "translation_ps": "چې ډېر مهربان دے"}, {"position": 2, "location": "1:3:2", "uthmani": "ٱلرَّحِيمِ", "indopak": "الرَّحِيۡمِۙ‏", "tajweed": "<rule class=ham_wasl>ٱ</rule><rule class=laam_shamsiyah>ل</rule>رَّح<rule class=madda_permissible>ِي</rule>مِ", "qpc_v1": "ﭜ", "qpc_v2": "ﱌ", "page": 1, "line": 4, "transliteration": "l-raḥīmi", "translation": "the Most Merciful", "translation_ur": "بار بار رحم فرمانے والا ہے", "translation_ps": "بار بار رحم کوونکے دے"}]}, {"verse_key": "1:4", "id": 4, "number": 4, "juz": 1, "hizb": 1, "rub_el_hizb": 1, "page": 1, "manzil": 1, "ruku": 1, "sajdah": null, "arabic": {"uthmani": {"uthmani": "مَـٰلِكِ يَوْمِ ٱلدِّينِ", "uthmani_simple": "ملك يوم الدين", "qpc_hafs": "مَٰلِكِ يَوۡمِ ٱلدِّينِ ٤", "qpc_v1": "ﭞ ﭟ ﭠ ﭡ", "qpc_v2": "ﱎ ﱏ ﱐ ﱑ"}, "indopak": {"indopak": "مٰلِكِ يَوۡمِ الدِّيۡنِؕ‏", "indopak_nastaleeq": "مٰلِكِ یَوْمِ الدِّیْنِ ۟ؕ", "qpc_nastaleeq": "مٰلِكِ یَوْمِ الدِّیْنِ ۟ؕ"}, "other": {"imlaei": "مَالِكِ يَوْمِ الدِّينِ", "imlaei_simple": "مالك يوم الدين"}, "tajweed": {"html": "مَ<tajweed class=madda_normal>ـٰ</tajweed>لِكِ يَوْمِ <tajweed class=ham_wasl>ٱ</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>دّ<tajweed class=madda_permissible>ِي</tajweed>نِ <span class=end>٤</span>", "plain": "مَـٰلِكِ يَوْمِ ٱلدِّينِ", "rules": [{"rule": "madda_normal", "start": 2, "end": 4, "text": "ـٰ"}, {"rule": "ham_wasl", "start": 16, "end": 17, "text": "ٱ"}, {"rule": "laam_shamsiyah", "start": 17, "end": 18, "text": "ل"}, {"rule": "madda_permissible", "start": 20, "end": 22, "text": "ِي"}]}}, "words": [{"position": 1, "location": "1:4:1", "uthmani": "مَـٰلِكِ", "indopak": "مٰلِكِ", "tajweed": "مَ<rule class=madda_normal>ـٰ</rule>لِكِ", "qpc_v1": "ﭞ", "qpc_v2": "ﱎ", "page": 1, "line": 4, "transliteration": "māliki", "translation": "(The) Master", "translation_ur": "مالک ہے", "translation_ps": "مالک دے"}, {"position": 2, "location": "1:4:2", "uthmani": "يَوْمِ", "indopak": "يَوۡمِ", "tajweed": "يَوۡمِ", "qpc_v1": "ﭟ", "qpc_v2": "ﱏ", "page": 1, "line": 4, "transliteration": "yawmi", "translation": "(of the) Day", "translation_ur": "دن کا", "translation_ps": "د ورځې"}, {"position": 3, "location": "1:4:3", "uthmani": "ٱلدِّينِ", "indopak": "الدِّيۡنِؕ‏", "tajweed": "<rule class=ham_wasl>ٱ</rule><rule class=laam_shamsiyah>ل</rule>دّ<rule class=madda_permissible>ِي</rule>نِ", "qpc_v1": "ﭠ", "qpc_v2": "ﱐ", "page": 1, "line": 4, "transliteration": "l-dīni", "translation": "(of the) Judgment", "translation_ur": "بدلے کے", "translation_ps": "د بدلې"}]}, {"verse_key": "1:5", "id": 5, "number": 5, "juz": 1, "hizb": 1, "rub_el_hizb": 1, "page": 1, "manzil": 1, "ruku": 1, "sajdah": null, "arabic": {"uthmani": {"uthmani": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", "uthmani_simple": "اياك نعبد واياك نستعين", "qpc_hafs": "إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ ٥", "qpc_v1": "ﭢ ﭣ ﭤ ﭥ ﭦ", "qpc_v2": "ﱒ ﱓ ﱔ ﱕ ﱖ"}, "indopak": {"indopak": "اِيَّاكَ نَعۡبُدُ وَاِيَّاكَ نَسۡتَعِيۡنُؕ‏", "indopak_nastaleeq": "اِیَّاكَ نَعْبُدُ وَاِیَّاكَ نَسْتَعِیْنُ ۟ؕ", "qpc_nastaleeq": "اِیَّاكَ نَعْبُدُ وَاِیَّاكَ نَسْتَعِیْنُ ۟ؕ"}, "other": {"imlaei": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", "imlaei_simple": "اياك نعبد واياك نستعين"}, "tajweed": {"html": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَع<tajweed class=madda_permissible>ِي</tajweed>نُ <span class=end>٥</span>", "plain": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", "rules": [{"rule": "madda_permissible", "start": 36, "end": 38, "text": "ِي"}]}}, "words": [{"position": 1, "location": "1:5:1", "uthmani": "إِيَّاكَ", "indopak": "اِيَّاكَ", "tajweed": "إِيَّاكَ", "qpc_v1": "ﭢ", "qpc_v2": "ﱒ", "page": 1, "line": 5, "transliteration": "iyyāka", "translation": "You Alone", "translation_ur": "صرف تیری", "translation_ps": "صرف ستا"}, {"position": 2, "location": "1:5:2", "uthmani": "نَعْبُدُ", "indopak": "نَعۡبُدُ", "tajweed": "نَعۡبُدُ", "qpc_v1": "ﭣ", "qpc_v2": "ﱓ", "page": 1, "line": 5, "transliteration": "naʿbudu", "translation": "we worship", "translation_ur": "ہم عبادت کرتے ہیں", "translation_ps": "مونږ عبادت کوو"}, {"position": 3, "location": "1:5:3", "uthmani": "وَإِيَّاكَ", "indopak": "وَاِيَّاكَ", "tajweed": "وَإِيَّاكَ", "qpc_v1": "ﭤ", "qpc_v2": "ﱔ", "page": 1, "line": 5, "transliteration": "wa-iyyāka", "translation": "and You Alone", "translation_ur": "اور صرف تجھ سے", "translation_ps": "او صرف تا نه"}, {"position": 4, "location": "1:5:4", "uthmani": "نَسْتَعِينُ", "indopak": "نَسۡتَعِيۡنُؕ‏", "tajweed": "نَسۡتَع<rule class=madda_permissible>ِي</rule>نُ", "qpc_v1": "ﭥ", "qpc_v2": "ﱕ", "page": 1, "line": 5, "transliteration": "nastaʿīnu", "translation": "we ask for help", "translation_ur": "ہم مدد چاہتے ہیں", "translation_ps": "مونږ مدد غواړو"}]}, {"verse_key": "1:6", "id": 6, "number": 6, "juz": 1, "hizb": 1, "rub_el_hizb": 1, "page": 1, "manzil": 1, "ruku": 1, "sajdah": null, "arabic": {"uthmani": {"uthmani": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "uthmani_simple": "اهدنا الصرط المستقيم", "qpc_hafs": "ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ ٦", "qpc_v1": "ﭧ ﭨ ﭩ ﭪ", "qpc_v2": "ﱗ ﱘ ﱙ ﱚ"}, "indopak": {"indopak": "اِهۡدِنَا الصِّرَاطَ الۡمُسۡتَقِيۡمَۙ‏", "indopak_nastaleeq": "اِهْدِنَا الصِّرَاطَ الْمُسْتَقِیْمَ ۟ۙ", "qpc_nastaleeq": "اِهْدِنَا الصِّرَاطَ الْمُسْتَقِیْمَ ۟ۙ"}, "other": {"imlaei": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ", "imlaei_simple": "اهدنا الصراط المستقيم"}, "tajweed": {"html": "ٱهْدِنَا <tajweed class=ham_wasl>ٱ</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>صِّر<tajweed class=madda_normal>َٲ</tajweed>طَ <tajweed class=ham_wasl>ٱ</tajweed>لْمُسْتَق<tajweed class=madda_permissible>ِي</tajweed>مَ <span class=end>٦</span>", "plain": "ٱهْدِنَا ٱلصِّرَٲطَ ٱلْمُسْتَقِيمَ", "rules": [{"rule": "ham_wasl", "start": 9, "end": 10, "text": "ٱ"}, {"rule": "laam_shamsiyah", "start": 10, "end": 11, "text": "ل"}, {"rule": "madda_normal", "start": 15, "end": 17, "text": "َٲ"}, {"rule": "ham_wasl", "start": 20, "end": 21, "text": "ٱ"}, {"rule": "madda_permissible", "start": 30, "end": 32, "text": "ِي"}]}}, "words": [{"position": 1, "location": "1:6:1", "uthmani": "ٱهْدِنَا", "indopak": "اِهۡدِنَا", "tajweed": "ٱهۡدِنَا", "qpc_v1": "ﭧ", "qpc_v2": "ﱗ", "page": 1, "line": 5, "transliteration": "ih'dinā", "translation": "Guide us", "translation_ur": "دکھا ہم کو", "translation_ps": "مونږ ته وښایه"}, {"position": 2, "location": "1:6:2", "uthmani": "ٱلصِّرَٰطَ", "indopak": "الصِّرَاطَ", "tajweed": "<rule class=ham_wasl>ٱ</rule><rule class=laam_shamsiyah>ل</rule>صِّر<rule class=madda_normal><rule class=custom-alef-maksora>ٰ</rule></rule>طَ", "qpc_v1": "ﭨ", "qpc_v2": "ﱘ", "page": 1, "line": 6, "transliteration": "l-ṣirāṭa", "translation": "(to) the path", "translation_ur": "راستہ", "translation_ps": "لاره"}, {"position": 3, "location": "1:6:3", "uthmani": "ٱلْمُسْتَقِيمَ", "indopak": "الۡمُسۡتَقِيۡمَۙ‏", "tajweed": "<rule class=ham_wasl>ٱ</rule>لۡمُسۡتَق<rule class=madda_permissible>ِي</rule>مَ", "qpc_v1": "ﭩ", "qpc_v2": "ﱙ", "page": 1, "line": 6, "transliteration": "l-mus'taqīma", "translation": "the straight", "translation_ur": "سیدھا", "translation_ps": "سمه"}]}, {"verse_key": "1:7", "id": 7, "number": 7, "juz": 1, "hizb": 1, "rub_el_hizb": 1, "page": 1, "manzil": 1, "ruku": 1, "sajdah": null, "arabic": {"uthmani": {"uthmani": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ", "uthmani_simple": "صرط الذين انعمت عليهم غير المغضوب عليهم ولا الضالين", "qpc_hafs": "صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ ٧", "qpc_v1": "ﭫ ﭬ ﭭ ﭮ ﭯ ﭰ ﭱ ﭲ ﭳ ﭴ", "qpc_v2": "ﱛ ﱜ ﱝ ﱞ ﱟ ﱠ ﱡ ﱢ ﱣ ﱤ"}, "indopak": {"indopak": "صِرَاطَ الَّذِيۡنَ اَنۡعَمۡتَ عَلَيۡهِمۡ ۙ‏ غَيۡرِ الۡمَغۡضُوۡبِ عَلَيۡهِمۡ وَلَا الضَّآلِّيۡنَ‏", "indopak_nastaleeq": "صِرَاطَ الَّذِیْنَ اَنْعَمْتَ عَلَیْهِمْ ۙ۬ۦ غَیْرِ الْمَغْضُوْبِ عَلَیْهِمْ وَلَا الضَّآلِّیْنَ ۟۠", "qpc_nastaleeq": "صِرَاطَ الَّذِیْنَ اَنْعَمْتَ عَلَیْهِمْ ۙ۬ غَیْرِ الْمَغْضُوْبِ عَلَیْهِمْ وَلَا الضَّآلِّیْنَ ۟۠"}, "other": {"imlaei": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ", "imlaei_simple": "صراط الذين انعمت عليهم غير المغضوب عليهم ولا الضالين"}, "tajweed": {"html": "صِر<tajweed class=madda_normal>َٲ</tajweed>طَ <tajweed class=ham_wasl>ٱ</tajweed>لَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ <tajweed class=ham_wasl>ٱ</tajweed>لْمَغْضُوبِ عَلَيْهِمْ وَلَا <tajweed class=ham_wasl>ٱ</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>ضّ<tajweed class=madda_necessary>َا</tajweed>ٓلّ<tajweed class=madda_permissible>ِي</tajweed>نَ <span class=end>٧</span>", "plain": "صِرَٲطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ", "rules": [{"rule": "madda_normal", "start": 3, "end": 5, "text": "َٲ"}, {"rule": "ham_wasl", "start": 8, "end": 9, "text": "ٱ"}, {"rule": "ham_wasl", "start": 47, "end": 48, "text": "ٱ"}, {"rule": "ham_wasl", "start": 77, "end": 78, "text": "ٱ"}, {"rule": "laam_shamsiyah", "start": 78, "end": 79, "text": "ل"}, {"rule": "madda_necessary", "start": 81, "end": 83, "text": "َا"}, {"rule": "madda_permissible", "start": 86, "end": 88, "text": "ِي"}]}}, "words": [{"position": 1, "location": "1:7:1", "uthmani": "صِرَٰطَ", "indopak": "صِرَاطَ", "tajweed": "صِر<rule class=madda_normal><rule class=custom-alef-maksora>ٰ</rule></rule>طَ", "qpc_v1": "ﭫ", "qpc_v2": "ﱛ", "page": 1, "line": 6, "transliteration": "ṣirāṭa", "translation": "(The) path", "translation_ur": "راستہ", "translation_ps": "لاره"}, {"position": 2, "location": "1:7:2", "uthmani": "ٱلَّذِينَ", "indopak": "الَّذِيۡنَ", "tajweed": "<rule class=ham_wasl>ٱ</rule>لَّذِينَ", "qpc_v1": "ﭬ", "qpc_v2": "ﱜ", "page": 1, "line": 6, "transliteration": "alladhīna", "translation": "(of) those", "translation_ur": "ان لوگوں کا", "translation_ps": "د هغو خلقو"}, {"position": 3, "location": "1:7:3", "uthmani": "أَنْعَمْتَ", "indopak": "اَنۡعَمۡتَ", "tajweed": "أَنۡعَمۡتَ", "qpc_v1": "ﭭ", "qpc_v2": "ﱝ", "page": 1, "line": 6, "transliteration": "anʿamta", "translation": "You have bestowed (Your) Favors", "translation_ur": "انعام کیا تو نے", "translation_ps": "انعام دې کړے دے"}, {"position": 4, "location": "1:7:4", "uthmani": "عَلَيْهِمْ", "indopak": "عَلَيۡهِمۡ ۙ‏", "tajweed": "عَلَيۡهِمۡ", "qpc_v1": "ﭮ", "qpc_v2": "ﱞ", "page": 1, "line": 7, "transliteration": "ʿalayhim", "translation": "on them", "translation_ur": "اوپر ان کے", "translation_ps": "په هغوي باندې"}, {"position": 5, "location": "1:7:5", "uthmani": "غَيْرِ", "indopak": "غَيۡرِ", "tajweed": "غَيۡرِ", "qpc_v1": "ﭯ", "qpc_v2": "ﱟ", "page": 1, "line": 7, "transliteration": "ghayri", "translation": "not (of)", "translation_ur": "نہ ان (لوگوں) کا", "translation_ps": "نه د هغو خلقو"}, {"position": 6, "location": "1:7:6", "uthmani": "ٱلْمَغْضُوبِ", "indopak": "الۡمَغۡضُوۡبِ", "tajweed": "<rule class=ham_wasl>ٱ</rule>لۡمَغۡضُوبِ", "qpc_v1": "ﭰ", "qpc_v2": "ﱠ", "page": 1, "line": 7, "transliteration": "l-maghḍūbi", "translation": "those who earned (Your) wrath", "translation_ur": "غضب کیا گیا", "translation_ps": "غضب پرې شوے دے"}, {"position": 7, "location": "1:7:7", "uthmani": "عَلَيْهِمْ", "indopak": "عَلَيۡهِمۡ", "tajweed": "عَلَيۡهِمۡ", "qpc_v1": "ﭱ", "qpc_v2": "ﱡ", "page": 1, "line": 7, "transliteration": "ʿalayhim", "translation": "on themselves", "translation_ur": "اوپر ان کے", "translation_ps": "په هغوي باندې"}, {"position": 8, "location": "1:7:8", "uthmani": "وَلَا", "indopak": "وَلَا", "tajweed": "وَلَا", "qpc_v1": "ﭲ", "qpc_v2": "ﱢ", "page": 1, "line": 8, "transliteration": "walā", "translation": "and not", "translation_ur": "اور نہ", "translation_ps": "او نه"}, {"position": 9, "location": "1:7:9", "uthmani": "ٱلضَّآلِّينَ", "indopak": "الضَّآلِّيۡنَ‏", "tajweed": "<rule class=ham_wasl>ٱ</rule><rule class=laam_shamsiyah>ل</rule>ضّ<rule class=madda_necessary>َا</rule>ٓلّ<rule class=madda_permissible>ِي</rule>نَ", "qpc_v1": "ﭳ", "qpc_v2": "ﱣ", "page": 1, "line": 8, "transliteration": "l-ḍālīna", "translation": "(of) those who go astray", "translation_ur": "ان (لوگوں) کا جو گمراہ ہیں / گم کردہ راہ ہیں", "translation_ps": "له هغو (خلکو) څخه چې ګمراه او ورک شوي دي"}]}]}
+{
+    "surah_id": 1,
+    "juz": 1,
+    "verses": [
+        {
+            "verse_key": "1:1",
+            "id": 1,
+            "number": 1,
+            "juz": 1,
+            "hizb": 1,
+            "rub_el_hizb": 1,
+            "page": 1,
+            "manzil": 1,
+            "ruku": 1,
+            "sajdah": null,
+            "arabic": {
+                "uthmani": {
+                    "uthmani": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+                    "uthmani_simple": "بسم الله الرحمن الرحيم",
+                    "qpc_hafs": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ١",
+                    "qpc_v1": "ﭑ ﭒ ﭓ ﭔ ﭕ",
+                    "qpc_v2": "ﱁ ﱂ ﱃ ﱄ ﱅ"
+                },
+                "indopak": {
+                    "indopak": "بِسۡمِ اللهِ الرَّحۡمٰنِ الرَّحِيۡمِ",
+                    "indopak_nastaleeq": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ ۟",
+                    "qpc_nastaleeq": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ ۟"
+                },
+                "other": {
+                    "imlaei": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+                    "imlaei_simple": "بسم الله الرحمن الرحيم"
+                },
+                "tajweed": {
+                    "html": "بِسْمِ <tajweed class=ham_wasl>ٱ</tajweed>للَّهِ <tajweed class=ham_wasl>ٱ</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>رَّحْمَ<tajweed class=madda_normal>ـٰ</tajweed>نِ <tajweed class=ham_wasl>ٱ</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>رَّح<tajweed class=madda_permissible>ِي</tajweed>مِ <span class=end>١</span>",
+                    "plain": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+                    "rules": [
+                        {
+                            "rule": "ham_wasl",
+                            "start": 7,
+                            "end": 8,
+                            "text": "ٱ"
+                        },
+                        {
+                            "rule": "ham_wasl",
+                            "start": 15,
+                            "end": 16,
+                            "text": "ٱ"
+                        },
+                        {
+                            "rule": "laam_shamsiyah",
+                            "start": 16,
+                            "end": 17,
+                            "text": "ل"
+                        },
+                        {
+                            "rule": "madda_normal",
+                            "start": 24,
+                            "end": 26,
+                            "text": "ـٰ"
+                        },
+                        {
+                            "rule": "ham_wasl",
+                            "start": 29,
+                            "end": 30,
+                            "text": "ٱ"
+                        },
+                        {
+                            "rule": "laam_shamsiyah",
+                            "start": 30,
+                            "end": 31,
+                            "text": "ل"
+                        },
+                        {
+                            "rule": "madda_permissible",
+                            "start": 35,
+                            "end": 37,
+                            "text": "ِي"
+                        }
+                    ]
+                }
+            },
+            "words": [
+                {
+                    "position": 1,
+                    "location": "1:1:1",
+                    "uthmani": "بِسْمِ",
+                    "indopak": "بِسۡمِ",
+                    "tajweed": "بِسۡمِ",
+                    "qpc_v1": "ﭑ",
+                    "qpc_v2": "ﱁ",
+                    "page": 1,
+                    "line": 2,
+                    "transliteration": "bis'mi",
+                    "translation": "In (the) name",
+                    "translation_ur": "ساتھ نام",
+                    "translation_ps": "په نوم"
+                },
+                {
+                    "position": 2,
+                    "location": "1:1:2",
+                    "uthmani": "ٱللَّهِ",
+                    "indopak": "اللهِ",
+                    "tajweed": "<rule class=ham_wasl>ٱ</rule>للَّهِ",
+                    "qpc_v1": "ﭒ",
+                    "qpc_v2": "ﱂ",
+                    "page": 1,
+                    "line": 2,
+                    "transliteration": "l-lahi",
+                    "translation": "(of) Allah",
+                    "translation_ur": "اللہ کے",
+                    "translation_ps": "د الله"
+                },
+                {
+                    "position": 3,
+                    "location": "1:1:3",
+                    "uthmani": "ٱلرَّحْمَـٰنِ",
+                    "indopak": "الرَّحۡمٰنِ",
+                    "tajweed": "<rule class=ham_wasl>ٱ</rule><rule class=laam_shamsiyah>ل</rule>رَّحۡمَ<rule class=madda_normal>ـٰ</rule>نِ",
+                    "qpc_v1": "ﭓ",
+                    "qpc_v2": "ﱃ",
+                    "page": 1,
+                    "line": 2,
+                    "transliteration": "l-raḥmāni",
+                    "translation": "the Most Gracious",
+                    "translation_ur": "جو بے حد مہربان ہے",
+                    "translation_ps": "چې ډېر مهربان دے"
+                },
+                {
+                    "position": 4,
+                    "location": "1:1:4",
+                    "uthmani": "ٱلرَّحِيمِ",
+                    "indopak": "الرَّحِيۡمِ",
+                    "tajweed": "<rule class=ham_wasl>ٱ</rule><rule class=laam_shamsiyah>ل</rule>رَّح<rule class=madda_permissible>ِي</rule>مِ",
+                    "qpc_v1": "ﭔ",
+                    "qpc_v2": "ﱄ",
+                    "page": 1,
+                    "line": 2,
+                    "transliteration": "l-raḥīmi",
+                    "translation": "the Most Merciful",
+                    "translation_ur": "بار بار رحم فرمانے والا ہے",
+                    "translation_ps": "بار بار رحم کوونکے دے"
+                }
+            ]
+        },
+        {
+            "verse_key": "1:2",
+            "id": 2,
+            "number": 2,
+            "juz": 1,
+            "hizb": 1,
+            "rub_el_hizb": 1,
+            "page": 1,
+            "manzil": 1,
+            "ruku": 1,
+            "sajdah": null,
+            "arabic": {
+                "uthmani": {
+                    "uthmani": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+                    "uthmani_simple": "الحمد لله رب العلمين",
+                    "qpc_hafs": "ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ ٢",
+                    "qpc_v1": "ﭖ ﭗ ﭘ ﭙ ﭚ",
+                    "qpc_v2": "ﱆ ﱇ ﱈ ﱉ ﱊ"
+                },
+                "indopak": {
+                    "indopak": "اَلۡحَمۡدُ لِلّٰهِ رَبِّ الۡعٰلَمِيۡنَۙ‏",
+                    "indopak_nastaleeq": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِیْنَ ۟ۙ",
+                    "qpc_nastaleeq": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِیْنَ ۟ۙ"
+                },
+                "other": {
+                    "imlaei": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+                    "imlaei_simple": "الحمد لله رب العالمين"
+                },
+                "tajweed": {
+                    "html": "ٱلْحَمْدُ لِلَّهِ رَبِّ <tajweed class=ham_wasl>ٱ</tajweed>لْعَ<tajweed class=madda_normal>ـٰ</tajweed>لَم<tajweed class=madda_permissible>ِي</tajweed>نَ <span class=end>٢</span>",
+                    "plain": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+                    "rules": [
+                        {
+                            "rule": "ham_wasl",
+                            "start": 24,
+                            "end": 25,
+                            "text": "ٱ"
+                        },
+                        {
+                            "rule": "madda_normal",
+                            "start": 29,
+                            "end": 31,
+                            "text": "ـٰ"
+                        },
+                        {
+                            "rule": "madda_permissible",
+                            "start": 34,
+                            "end": 36,
+                            "text": "ِي"
+                        }
+                    ]
+                }
+            },
+            "words": [
+                {
+                    "position": 1,
+                    "location": "1:2:1",
+                    "uthmani": "ٱلْحَمْدُ",
+                    "indopak": "اَلۡحَمۡدُ",
+                    "tajweed": "ٱلۡحَمۡدُ",
+                    "qpc_v1": "ﭖ",
+                    "qpc_v2": "ﱆ",
+                    "page": 1,
+                    "line": 3,
+                    "transliteration": "al-ḥamdu",
+                    "translation": "All praises and thanks",
+                    "translation_ur": "سب تعریف",
+                    "translation_ps": "ټول تعریف"
+                },
+                {
+                    "position": 2,
+                    "location": "1:2:2",
+                    "uthmani": "لِلَّهِ",
+                    "indopak": "لِلّٰهِ",
+                    "tajweed": "لِلَّهِ",
+                    "qpc_v1": "ﭗ",
+                    "qpc_v2": "ﱇ",
+                    "page": 1,
+                    "line": 3,
+                    "transliteration": "lillahi",
+                    "translation": "(be) to Allah",
+                    "translation_ur": "اللہ کے لیے ہے",
+                    "translation_ps": "د الله دپاره دے"
+                },
+                {
+                    "position": 3,
+                    "location": "1:2:3",
+                    "uthmani": "رَبِّ",
+                    "indopak": "رَبِّ",
+                    "tajweed": "رَبِّ",
+                    "qpc_v1": "ﭘ",
+                    "qpc_v2": "ﱈ",
+                    "page": 1,
+                    "line": 3,
+                    "transliteration": "rabbi",
+                    "translation": "the Lord",
+                    "translation_ur": "جو رب ہے",
+                    "translation_ps": "چې رب دے"
+                },
+                {
+                    "position": 4,
+                    "location": "1:2:4",
+                    "uthmani": "ٱلْعَـٰلَمِينَ",
+                    "indopak": "الۡعٰلَمِيۡنَۙ‏",
+                    "tajweed": "<rule class=ham_wasl>ٱ</rule>لۡعَ<rule class=madda_normal>ـٰ</rule>لَم<rule class=madda_permissible>ِي</rule>نَ",
+                    "qpc_v1": "ﭙ",
+                    "qpc_v2": "ﱉ",
+                    "page": 1,
+                    "line": 3,
+                    "transliteration": "l-ʿālamīna",
+                    "translation": "of the universe",
+                    "translation_ur": "تمام جہانوں کا",
+                    "translation_ps": "د ټولو جهانونو"
+                }
+            ]
+        },
+        {
+            "verse_key": "1:3",
+            "id": 3,
+            "number": 3,
+            "juz": 1,
+            "hizb": 1,
+            "rub_el_hizb": 1,
+            "page": 1,
+            "manzil": 1,
+            "ruku": 1,
+            "sajdah": null,
+            "arabic": {
+                "uthmani": {
+                    "uthmani": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+                    "uthmani_simple": "الرحمن الرحيم",
+                    "qpc_hafs": "ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ٣",
+                    "qpc_v1": "ﭛ ﭜ ﭝ",
+                    "qpc_v2": "ﱋ ﱌ ﱍ"
+                },
+                "indopak": {
+                    "indopak": "الرَّحۡمٰنِ الرَّحِيۡمِۙ‏",
+                    "indopak_nastaleeq": "الرَّحْمٰنِ الرَّحِیْمِ ۟ۙ",
+                    "qpc_nastaleeq": "الرَّحْمٰنِ الرَّحِیْمِ ۟ۙ"
+                },
+                "other": {
+                    "imlaei": "الرَّحْمَٰنِ الرَّحِيمِ",
+                    "imlaei_simple": "الرحمن الرحيم"
+                },
+                "tajweed": {
+                    "html": "ٱ<tajweed class=laam_shamsiyah>ل</tajweed>رَّحْمَ<tajweed class=madda_normal>ـٰ</tajweed>نِ <tajweed class=ham_wasl>ٱ</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>رَّح<tajweed class=madda_permissible>ِي</tajweed>مِ <span class=end>٣</span>",
+                    "plain": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+                    "rules": [
+                        {
+                            "rule": "laam_shamsiyah",
+                            "start": 1,
+                            "end": 2,
+                            "text": "ل"
+                        },
+                        {
+                            "rule": "madda_normal",
+                            "start": 9,
+                            "end": 11,
+                            "text": "ـٰ"
+                        },
+                        {
+                            "rule": "ham_wasl",
+                            "start": 14,
+                            "end": 15,
+                            "text": "ٱ"
+                        },
+                        {
+                            "rule": "laam_shamsiyah",
+                            "start": 15,
+                            "end": 16,
+                            "text": "ل"
+                        },
+                        {
+                            "rule": "madda_permissible",
+                            "start": 20,
+                            "end": 22,
+                            "text": "ِي"
+                        }
+                    ]
+                }
+            },
+            "words": [
+                {
+                    "position": 1,
+                    "location": "1:3:1",
+                    "uthmani": "ٱلرَّحْمَـٰنِ",
+                    "indopak": "الرَّحۡمٰنِ",
+                    "tajweed": "ٱ<rule class=laam_shamsiyah>ل</rule>رَّحۡمَ<rule class=madda_normal>ـٰ</rule>نِ",
+                    "qpc_v1": "ﭛ",
+                    "qpc_v2": "ﱋ",
+                    "page": 1,
+                    "line": 4,
+                    "transliteration": "al-raḥmāni",
+                    "translation": "The Most Gracious",
+                    "translation_ur": "جو بہت مہربان",
+                    "translation_ps": "چې ډېر مهربان دے"
+                },
+                {
+                    "position": 2,
+                    "location": "1:3:2",
+                    "uthmani": "ٱلرَّحِيمِ",
+                    "indopak": "الرَّحِيۡمِۙ‏",
+                    "tajweed": "<rule class=ham_wasl>ٱ</rule><rule class=laam_shamsiyah>ل</rule>رَّح<rule class=madda_permissible>ِي</rule>مِ",
+                    "qpc_v1": "ﭜ",
+                    "qpc_v2": "ﱌ",
+                    "page": 1,
+                    "line": 4,
+                    "transliteration": "l-raḥīmi",
+                    "translation": "the Most Merciful",
+                    "translation_ur": "بار بار رحم فرمانے والا ہے",
+                    "translation_ps": "بار بار رحم کوونکے دے"
+                }
+            ]
+        },
+        {
+            "verse_key": "1:4",
+            "id": 4,
+            "number": 4,
+            "juz": 1,
+            "hizb": 1,
+            "rub_el_hizb": 1,
+            "page": 1,
+            "manzil": 1,
+            "ruku": 1,
+            "sajdah": null,
+            "arabic": {
+                "uthmani": {
+                    "uthmani": "مَـٰلِكِ يَوْمِ ٱلدِّينِ",
+                    "uthmani_simple": "ملك يوم الدين",
+                    "qpc_hafs": "مَٰلِكِ يَوۡمِ ٱلدِّينِ ٤",
+                    "qpc_v1": "ﭞ ﭟ ﭠ ﭡ",
+                    "qpc_v2": "ﱎ ﱏ ﱐ ﱑ"
+                },
+                "indopak": {
+                    "indopak": "مٰلِكِ يَوۡمِ الدِّيۡنِؕ‏",
+                    "indopak_nastaleeq": "مٰلِكِ یَوْمِ الدِّیْنِ ۟ؕ",
+                    "qpc_nastaleeq": "مٰلِكِ یَوْمِ الدِّیْنِ ۟ؕ"
+                },
+                "other": {
+                    "imlaei": "مَالِكِ يَوْمِ الدِّينِ",
+                    "imlaei_simple": "مالك يوم الدين"
+                },
+                "tajweed": {
+                    "html": "مَ<tajweed class=madda_normal>ـٰ</tajweed>لِكِ يَوْمِ <tajweed class=ham_wasl>ٱ</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>دّ<tajweed class=madda_permissible>ِي</tajweed>نِ <span class=end>٤</span>",
+                    "plain": "مَـٰلِكِ يَوْمِ ٱلدِّينِ",
+                    "rules": [
+                        {
+                            "rule": "madda_normal",
+                            "start": 2,
+                            "end": 4,
+                            "text": "ـٰ"
+                        },
+                        {
+                            "rule": "ham_wasl",
+                            "start": 16,
+                            "end": 17,
+                            "text": "ٱ"
+                        },
+                        {
+                            "rule": "laam_shamsiyah",
+                            "start": 17,
+                            "end": 18,
+                            "text": "ل"
+                        },
+                        {
+                            "rule": "madda_permissible",
+                            "start": 20,
+                            "end": 22,
+                            "text": "ِي"
+                        }
+                    ]
+                }
+            },
+            "words": [
+                {
+                    "position": 1,
+                    "location": "1:4:1",
+                    "uthmani": "مَـٰلِكِ",
+                    "indopak": "مٰلِكِ",
+                    "tajweed": "مَ<rule class=madda_normal>ـٰ</rule>لِكِ",
+                    "qpc_v1": "ﭞ",
+                    "qpc_v2": "ﱎ",
+                    "page": 1,
+                    "line": 4,
+                    "transliteration": "māliki",
+                    "translation": "(The) Master",
+                    "translation_ur": "مالک ہے",
+                    "translation_ps": "مالک دے"
+                },
+                {
+                    "position": 2,
+                    "location": "1:4:2",
+                    "uthmani": "يَوْمِ",
+                    "indopak": "يَوۡمِ",
+                    "tajweed": "يَوۡمِ",
+                    "qpc_v1": "ﭟ",
+                    "qpc_v2": "ﱏ",
+                    "page": 1,
+                    "line": 4,
+                    "transliteration": "yawmi",
+                    "translation": "(of the) Day",
+                    "translation_ur": "دن کا",
+                    "translation_ps": "د ورځې"
+                },
+                {
+                    "position": 3,
+                    "location": "1:4:3",
+                    "uthmani": "ٱلدِّينِ",
+                    "indopak": "الدِّيۡنِؕ‏",
+                    "tajweed": "<rule class=ham_wasl>ٱ</rule><rule class=laam_shamsiyah>ل</rule>دّ<rule class=madda_permissible>ِي</rule>نِ",
+                    "qpc_v1": "ﭠ",
+                    "qpc_v2": "ﱐ",
+                    "page": 1,
+                    "line": 4,
+                    "transliteration": "l-dīni",
+                    "translation": "(of the) Judgment",
+                    "translation_ur": "بدلے کے",
+                    "translation_ps": "د بدلې"
+                }
+            ]
+        },
+        {
+            "verse_key": "1:5",
+            "id": 5,
+            "number": 5,
+            "juz": 1,
+            "hizb": 1,
+            "rub_el_hizb": 1,
+            "page": 1,
+            "manzil": 1,
+            "ruku": 1,
+            "sajdah": null,
+            "arabic": {
+                "uthmani": {
+                    "uthmani": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+                    "uthmani_simple": "اياك نعبد واياك نستعين",
+                    "qpc_hafs": "إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ ٥",
+                    "qpc_v1": "ﭢ ﭣ ﭤ ﭥ ﭦ",
+                    "qpc_v2": "ﱒ ﱓ ﱔ ﱕ ﱖ"
+                },
+                "indopak": {
+                    "indopak": "اِيَّاكَ نَعۡبُدُ وَاِيَّاكَ نَسۡتَعِيۡنُؕ‏",
+                    "indopak_nastaleeq": "اِیَّاكَ نَعْبُدُ وَاِیَّاكَ نَسْتَعِیْنُ ۟ؕ",
+                    "qpc_nastaleeq": "اِیَّاكَ نَعْبُدُ وَاِیَّاكَ نَسْتَعِیْنُ ۟ؕ"
+                },
+                "other": {
+                    "imlaei": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+                    "imlaei_simple": "اياك نعبد واياك نستعين"
+                },
+                "tajweed": {
+                    "html": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَع<tajweed class=madda_permissible>ِي</tajweed>نُ <span class=end>٥</span>",
+                    "plain": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+                    "rules": [
+                        {
+                            "rule": "madda_permissible",
+                            "start": 36,
+                            "end": 38,
+                            "text": "ِي"
+                        }
+                    ]
+                }
+            },
+            "words": [
+                {
+                    "position": 1,
+                    "location": "1:5:1",
+                    "uthmani": "إِيَّاكَ",
+                    "indopak": "اِيَّاكَ",
+                    "tajweed": "إِيَّاكَ",
+                    "qpc_v1": "ﭢ",
+                    "qpc_v2": "ﱒ",
+                    "page": 1,
+                    "line": 5,
+                    "transliteration": "iyyāka",
+                    "translation": "You Alone",
+                    "translation_ur": "صرف تیری",
+                    "translation_ps": "صرف ستا"
+                },
+                {
+                    "position": 2,
+                    "location": "1:5:2",
+                    "uthmani": "نَعْبُدُ",
+                    "indopak": "نَعۡبُدُ",
+                    "tajweed": "نَعۡبُدُ",
+                    "qpc_v1": "ﭣ",
+                    "qpc_v2": "ﱓ",
+                    "page": 1,
+                    "line": 5,
+                    "transliteration": "naʿbudu",
+                    "translation": "we worship",
+                    "translation_ur": "ہم عبادت کرتے ہیں",
+                    "translation_ps": "مونږ عبادت کوو"
+                },
+                {
+                    "position": 3,
+                    "location": "1:5:3",
+                    "uthmani": "وَإِيَّاكَ",
+                    "indopak": "وَاِيَّاكَ",
+                    "tajweed": "وَإِيَّاكَ",
+                    "qpc_v1": "ﭤ",
+                    "qpc_v2": "ﱔ",
+                    "page": 1,
+                    "line": 5,
+                    "transliteration": "wa-iyyāka",
+                    "translation": "and You Alone",
+                    "translation_ur": "اور صرف تجھ سے",
+                    "translation_ps": "او صرف تا نه"
+                },
+                {
+                    "position": 4,
+                    "location": "1:5:4",
+                    "uthmani": "نَسْتَعِينُ",
+                    "indopak": "نَسۡتَعِيۡنُؕ‏",
+                    "tajweed": "نَسۡتَع<rule class=madda_permissible>ِي</rule>نُ",
+                    "qpc_v1": "ﭥ",
+                    "qpc_v2": "ﱕ",
+                    "page": 1,
+                    "line": 5,
+                    "transliteration": "nastaʿīnu",
+                    "translation": "we ask for help",
+                    "translation_ur": "ہم مدد چاہتے ہیں",
+                    "translation_ps": "مونږ مدد غواړو"
+                }
+            ]
+        },
+        {
+            "verse_key": "1:6",
+            "id": 6,
+            "number": 6,
+            "juz": 1,
+            "hizb": 1,
+            "rub_el_hizb": 1,
+            "page": 1,
+            "manzil": 1,
+            "ruku": 1,
+            "sajdah": null,
+            "arabic": {
+                "uthmani": {
+                    "uthmani": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+                    "uthmani_simple": "اهدنا الصرط المستقيم",
+                    "qpc_hafs": "ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ ٦",
+                    "qpc_v1": "ﭧ ﭨ ﭩ ﭪ",
+                    "qpc_v2": "ﱗ ﱘ ﱙ ﱚ"
+                },
+                "indopak": {
+                    "indopak": "اِهۡدِنَا الصِّرَاطَ الۡمُسۡتَقِيۡمَۙ‏",
+                    "indopak_nastaleeq": "اِهْدِنَا الصِّرَاطَ الْمُسْتَقِیْمَ ۟ۙ",
+                    "qpc_nastaleeq": "اِهْدِنَا الصِّرَاطَ الْمُسْتَقِیْمَ ۟ۙ"
+                },
+                "other": {
+                    "imlaei": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+                    "imlaei_simple": "اهدنا الصراط المستقيم"
+                },
+                "tajweed": {
+                    "html": "ٱهْدِنَا <tajweed class=ham_wasl>ٱ</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>صِّر<tajweed class=madda_normal>َٲ</tajweed>طَ <tajweed class=ham_wasl>ٱ</tajweed>لْمُسْتَق<tajweed class=madda_permissible>ِي</tajweed>مَ <span class=end>٦</span>",
+                    "plain": "ٱهْدِنَا ٱلصِّرَٲطَ ٱلْمُسْتَقِيمَ",
+                    "rules": [
+                        {
+                            "rule": "ham_wasl",
+                            "start": 9,
+                            "end": 10,
+                            "text": "ٱ"
+                        },
+                        {
+                            "rule": "laam_shamsiyah",
+                            "start": 10,
+                            "end": 11,
+                            "text": "ل"
+                        },
+                        {
+                            "rule": "madda_normal",
+                            "start": 15,
+                            "end": 17,
+                            "text": "َٲ"
+                        },
+                        {
+                            "rule": "ham_wasl",
+                            "start": 20,
+                            "end": 21,
+                            "text": "ٱ"
+                        },
+                        {
+                            "rule": "madda_permissible",
+                            "start": 30,
+                            "end": 32,
+                            "text": "ِي"
+                        }
+                    ]
+                }
+            },
+            "words": [
+                {
+                    "position": 1,
+                    "location": "1:6:1",
+                    "uthmani": "ٱهْدِنَا",
+                    "indopak": "اِهۡدِنَا",
+                    "tajweed": "ٱهۡدِنَا",
+                    "qpc_v1": "ﭧ",
+                    "qpc_v2": "ﱗ",
+                    "page": 1,
+                    "line": 5,
+                    "transliteration": "ih'dinā",
+                    "translation": "Guide us",
+                    "translation_ur": "دکھا ہم کو",
+                    "translation_ps": "مونږ ته وښایه"
+                },
+                {
+                    "position": 2,
+                    "location": "1:6:2",
+                    "uthmani": "ٱلصِّرَٰطَ",
+                    "indopak": "الصِّرَاطَ",
+                    "tajweed": "<rule class=ham_wasl>ٱ</rule><rule class=laam_shamsiyah>ل</rule>صِّر<rule class=madda_normal><rule class=custom-alef-maksora>ٰ</rule></rule>طَ",
+                    "qpc_v1": "ﭨ",
+                    "qpc_v2": "ﱘ",
+                    "page": 1,
+                    "line": 6,
+                    "transliteration": "l-ṣirāṭa",
+                    "translation": "(to) the path",
+                    "translation_ur": "راستہ",
+                    "translation_ps": "لاره"
+                },
+                {
+                    "position": 3,
+                    "location": "1:6:3",
+                    "uthmani": "ٱلْمُسْتَقِيمَ",
+                    "indopak": "الۡمُسۡتَقِيۡمَۙ‏",
+                    "tajweed": "<rule class=ham_wasl>ٱ</rule>لۡمُسۡتَق<rule class=madda_permissible>ِي</rule>مَ",
+                    "qpc_v1": "ﭩ",
+                    "qpc_v2": "ﱙ",
+                    "page": 1,
+                    "line": 6,
+                    "transliteration": "l-mus'taqīma",
+                    "translation": "the straight",
+                    "translation_ur": "سیدھا",
+                    "translation_ps": "سمه"
+                }
+            ]
+        },
+        {
+            "verse_key": "1:7",
+            "id": 7,
+            "number": 7,
+            "juz": 1,
+            "hizb": 1,
+            "rub_el_hizb": 1,
+            "page": 1,
+            "manzil": 1,
+            "ruku": 1,
+            "sajdah": null,
+            "arabic": {
+                "uthmani": {
+                    "uthmani": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+                    "uthmani_simple": "صرط الذين انعمت عليهم غير المغضوب عليهم ولا الضالين",
+                    "qpc_hafs": "صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ ٧",
+                    "qpc_v1": "ﭫ ﭬ ﭭ ﭮ ﭯ ﭰ ﭱ ﭲ ﭳ ﭴ",
+                    "qpc_v2": "ﱛ ﱜ ﱝ ﱞ ﱟ ﱠ ﱡ ﱢ ﱣ ﱤ"
+                },
+                "indopak": {
+                    "indopak": "صِرَاطَ الَّذِيۡنَ اَنۡعَمۡتَ عَلَيۡهِمۡ ۙ‏ غَيۡرِ الۡمَغۡضُوۡبِ عَلَيۡهِمۡ وَلَا الضَّآلِّيۡنَ‏",
+                    "indopak_nastaleeq": "صِرَاطَ الَّذِیْنَ اَنْعَمْتَ عَلَیْهِمْ ۙ۬ۦ غَیْرِ الْمَغْضُوْبِ عَلَیْهِمْ وَلَا الضَّآلِّیْنَ ۟۠",
+                    "qpc_nastaleeq": "صِرَاطَ الَّذِیْنَ اَنْعَمْتَ عَلَیْهِمْ ۙ۬ غَیْرِ الْمَغْضُوْبِ عَلَیْهِمْ وَلَا الضَّآلِّیْنَ ۟۠"
+                },
+                "other": {
+                    "imlaei": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+                    "imlaei_simple": "صراط الذين انعمت عليهم غير المغضوب عليهم ولا الضالين"
+                },
+                "tajweed": {
+                    "html": "صِر<tajweed class=madda_normal>َٲ</tajweed>طَ <tajweed class=ham_wasl>ٱ</tajweed>لَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ <tajweed class=ham_wasl>ٱ</tajweed>لْمَغْضُوبِ عَلَيْهِمْ وَلَا <tajweed class=ham_wasl>ٱ</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>ضّ<tajweed class=madda_necessary>َا</tajweed>ٓلّ<tajweed class=madda_permissible>ِي</tajweed>نَ <span class=end>٧</span>",
+                    "plain": "صِرَٲطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+                    "rules": [
+                        {
+                            "rule": "madda_normal",
+                            "start": 3,
+                            "end": 5,
+                            "text": "َٲ"
+                        },
+                        {
+                            "rule": "ham_wasl",
+                            "start": 8,
+                            "end": 9,
+                            "text": "ٱ"
+                        },
+                        {
+                            "rule": "ham_wasl",
+                            "start": 47,
+                            "end": 48,
+                            "text": "ٱ"
+                        },
+                        {
+                            "rule": "ham_wasl",
+                            "start": 77,
+                            "end": 78,
+                            "text": "ٱ"
+                        },
+                        {
+                            "rule": "laam_shamsiyah",
+                            "start": 78,
+                            "end": 79,
+                            "text": "ل"
+                        },
+                        {
+                            "rule": "madda_necessary",
+                            "start": 81,
+                            "end": 83,
+                            "text": "َا"
+                        },
+                        {
+                            "rule": "madda_permissible",
+                            "start": 86,
+                            "end": 88,
+                            "text": "ِي"
+                        }
+                    ]
+                }
+            },
+            "words": [
+                {
+                    "position": 1,
+                    "location": "1:7:1",
+                    "uthmani": "صِرَٰطَ",
+                    "indopak": "صِرَاطَ",
+                    "tajweed": "صِر<rule class=madda_normal><rule class=custom-alef-maksora>ٰ</rule></rule>طَ",
+                    "qpc_v1": "ﭫ",
+                    "qpc_v2": "ﱛ",
+                    "page": 1,
+                    "line": 6,
+                    "transliteration": "ṣirāṭa",
+                    "translation": "(The) path",
+                    "translation_ur": "راستہ",
+                    "translation_ps": "لاره"
+                },
+                {
+                    "position": 2,
+                    "location": "1:7:2",
+                    "uthmani": "ٱلَّذِينَ",
+                    "indopak": "الَّذِيۡنَ",
+                    "tajweed": "<rule class=ham_wasl>ٱ</rule>لَّذِينَ",
+                    "qpc_v1": "ﭬ",
+                    "qpc_v2": "ﱜ",
+                    "page": 1,
+                    "line": 6,
+                    "transliteration": "alladhīna",
+                    "translation": "(of) those",
+                    "translation_ur": "ان لوگوں کا",
+                    "translation_ps": "د هغو خلقو"
+                },
+                {
+                    "position": 3,
+                    "location": "1:7:3",
+                    "uthmani": "أَنْعَمْتَ",
+                    "indopak": "اَنۡعَمۡتَ",
+                    "tajweed": "أَنۡعَمۡتَ",
+                    "qpc_v1": "ﭭ",
+                    "qpc_v2": "ﱝ",
+                    "page": 1,
+                    "line": 6,
+                    "transliteration": "anʿamta",
+                    "translation": "You have bestowed (Your) Favors",
+                    "translation_ur": "انعام کیا تو نے",
+                    "translation_ps": "انعام دې کړے دے"
+                },
+                {
+                    "position": 4,
+                    "location": "1:7:4",
+                    "uthmani": "عَلَيْهِمْ",
+                    "indopak": "عَلَيۡهِمۡ ۙ‏",
+                    "tajweed": "عَلَيۡهِمۡ",
+                    "qpc_v1": "ﭮ",
+                    "qpc_v2": "ﱞ",
+                    "page": 1,
+                    "line": 7,
+                    "transliteration": "ʿalayhim",
+                    "translation": "on them",
+                    "translation_ur": "اوپر ان کے",
+                    "translation_ps": "په هغوي باندې"
+                },
+                {
+                    "position": 5,
+                    "location": "1:7:5",
+                    "uthmani": "غَيْرِ",
+                    "indopak": "غَيۡرِ",
+                    "tajweed": "غَيۡرِ",
+                    "qpc_v1": "ﭯ",
+                    "qpc_v2": "ﱟ",
+                    "page": 1,
+                    "line": 7,
+                    "transliteration": "ghayri",
+                    "translation": "not (of)",
+                    "translation_ur": "نہ ان (لوگوں) کا",
+                    "translation_ps": "نه د هغو خلقو"
+                },
+                {
+                    "position": 6,
+                    "location": "1:7:6",
+                    "uthmani": "ٱلْمَغْضُوبِ",
+                    "indopak": "الۡمَغۡضُوۡبِ",
+                    "tajweed": "<rule class=ham_wasl>ٱ</rule>لۡمَغۡضُوبِ",
+                    "qpc_v1": "ﭰ",
+                    "qpc_v2": "ﱠ",
+                    "page": 1,
+                    "line": 7,
+                    "transliteration": "l-maghḍūbi",
+                    "translation": "those who earned (Your) wrath",
+                    "translation_ur": "غضب کیا گیا",
+                    "translation_ps": "غضب پرې شوے دے"
+                },
+                {
+                    "position": 7,
+                    "location": "1:7:7",
+                    "uthmani": "عَلَيْهِمْ",
+                    "indopak": "عَلَيۡهِمۡ",
+                    "tajweed": "عَلَيۡهِمۡ",
+                    "qpc_v1": "ﭱ",
+                    "qpc_v2": "ﱡ",
+                    "page": 1,
+                    "line": 7,
+                    "transliteration": "ʿalayhim",
+                    "translation": "on themselves",
+                    "translation_ur": "اوپر ان کے",
+                    "translation_ps": "په هغوي باندې"
+                },
+                {
+                    "position": 8,
+                    "location": "1:7:8",
+                    "uthmani": "وَلَا",
+                    "indopak": "وَلَا",
+                    "tajweed": "وَلَا",
+                    "qpc_v1": "ﭲ",
+                    "qpc_v2": "ﱢ",
+                    "page": 1,
+                    "line": 8,
+                    "transliteration": "walā",
+                    "translation": "and not",
+                    "translation_ur": "اور نہ",
+                    "translation_ps": "او نه"
+                },
+                {
+                    "position": 9,
+                    "location": "1:7:9",
+                    "uthmani": "ٱلضَّآلِّينَ",
+                    "indopak": "الضَّآلِّيۡنَ‏",
+                    "tajweed": "<rule class=ham_wasl>ٱ</rule><rule class=laam_shamsiyah>ل</rule>ضّ<rule class=madda_necessary>َا</rule>ٓلّ<rule class=madda_permissible>ِي</rule>نَ",
+                    "qpc_v1": "ﭳ",
+                    "qpc_v2": "ﱣ",
+                    "page": 1,
+                    "line": 8,
+                    "transliteration": "l-ḍālīna",
+                    "translation": "(of) those who go astray",
+                    "translation_ur": "ان (لوگوں) کا جو گمراہ ہیں / گم کردہ راہ ہیں",
+                    "translation_ps": "له هغو (خلکو) څخه چې ګمراه او ورک شوي دي"
+                }
+            ]
+        }
+    ]
+}
